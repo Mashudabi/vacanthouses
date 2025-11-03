@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0a1b3f;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.auth-box {
+  background: #11255a;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.auth-box input {
+  width: 90%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  background: #2574fc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d5bd6;
+}
+
+.hidden {
+  display: none;
+}
+
+.dashboard-body {
+  background: #061026;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #0a1b3f;
+  position: sticky;
+  top: 0;
+}
+
+.area-list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.area {
+  background: #2b8aef;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.house-card {
+  background: #0c1624;
+  margin: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.house-card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 150px;
+  object-fit: cover;
+}

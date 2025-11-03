@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vacant Houses — Welcome</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="welcome-body">
+  <div class="container">
+    <h1>🏠 Welcome to Vacant Houses Updates</h1>
+    <p>Find your next home easily and securely.</p>
+
+    <div id="auth-section">
+      <div id="signup-box" class="auth-box hidden">
+        <h2>Sign Up</h2>
+        <input type="text" id="signup-name" placeholder="Full Name" />
+        <input type="email" id="signup-email" placeholder="Email" />
+        <input type="tel" id="signup-phone" placeholder="Phone Number" />
+        <input type="password" id="signup-password" placeholder="Password" />
+        <input type="password" id="signup-confirm" placeholder="Confirm Password" />
+        <button id="signup-btn">Create Account</button>
+        <p>Already have an account? <a href="#" id="to-login">Login</a></p>
+      </div>
+
+      <div id="login-box" class="auth-box">
+        <h2>Login</h2>
+        <input type="email" id="login-email" placeholder="Email" />
+        <input type="password" id="login-password" placeholder="Password" />
+        <button id="login-btn">Login</button>
+        <p>New user? <a href="#" id="to-signup">Sign Up</a></p>
+        <p><a href="#" id="forgot-password">Forgot Password?</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/ui.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
